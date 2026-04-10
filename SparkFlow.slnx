@@ -1,0 +1,64 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Admin/">
+    <Project Path="src/Admin/SparkFlow.Admin.Contracts/SparkFlow.Admin.Contracts.csproj" />
+    <Project Path="src/Admin/SparkFlow.Admin.Desktop/SparkFlow.Admin.Desktop.csproj" />
+    <Project Path="src/Admin/SparkFlow.Admin.ServerClient/SparkFlow.Admin.ServerClient.csproj" />
+    <Project Path="src/Admin/SparkFlow.Admin.ViewModels/SparkFlow.Admin.ViewModels.csproj" />
+    <Project Path="src/Admin/SparkFlow.Admin.Views/SparkFlow.Admin.Views.csproj" />
+  </Folder>
+  <Folder Name="/src/Agent/">
+    <Project Path="src/Agent/SparkFlow.Agent.Contracts/SparkFlow.Agent.Contracts.csproj" />
+    <Project Path="src/Agent/SparkFlow.Agent.Host/SparkFlow.Agent.Host.csproj" />
+    <Project Path="src/Agent/SparkFlow.Agent.Infrastructure/SparkFlow.Agent.Infrastructure.csproj" />
+    <Project Path="src/Agent/SparkFlow.Agent.Runtime/SparkFlow.Agent.Runtime.csproj" />
+    <Project Path="src/Agent/SparkFlow.Agent.ServerClient/SparkFlow.Agent.ServerClient.csproj" />
+    <Project Path="src/Agent/SparkFlow.Agent.WorkerService/SparkFlow.Agent.WorkerService.csproj" />
+  </Folder>
+  <Folder Name="/src/Client/">
+    <Project Path="src/Client/SparkFlow.Client.AgentClient/SparkFlow.Client.AgentClient.csproj" />
+    <Project Path="src/Client/SparkFlow.Client.Contracts/SparkFlow.Client.Contracts.csproj" />
+    <Project Path="src/Client/SparkFlow.Client.Desktop/SparkFlow.Client.Desktop.csproj" />
+    <Project Path="src/Client/SparkFlow.Client.ViewModels/SparkFlow.Client.ViewModels.csproj" />
+    <Project Path="src/Client/SparkFlow.Client.Views/SparkFlow.Client.Views.csproj" />
+  </Folder>
+  <Folder Name="/src/Contracts/">
+    <Project Path="src/Contracts/SparkFlow.GameContracts/SparkFlow.GameContracts.csproj" />
+  </Folder>
+  <Folder Name="/src/External/">
+    <Project Path="src/External/SparkFlow.External.Adb/SparkFlow.External.Adb.csproj" />
+    <Project Path="src/External/SparkFlow.External.DeviceBinding/SparkFlow.External.DeviceBinding.csproj" />
+    <Project Path="src/External/SparkFlow.External.Emulator/SparkFlow.External.Emulator.csproj" />
+    <Project Path="src/External/SparkFlow.External.Licensing/SparkFlow.External.Licensing.csproj" />
+    <Project Path="src/External/SparkFlow.External.Settings/SparkFlow.External.Settings.csproj" />
+    <Project Path="src/External/SukiUI/SukiUI.csproj" />
+    <Project Path="src/External/SparkFlow.External.Utilities/SparkFlow.External.Utilities.csproj" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="src/Infrastructure/SparkFlow.Infrastructure.Messaging/SparkFlow.Infrastructure.Messaging.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/WarAndOrder/">
+    <Project Path="src/Modules/WarAndOrder/WarAndOrder.Module/WarAndOrder.Module.csproj" />
+  </Folder>
+  <Folder Name="/src/Server/">
+    <Project Path="src/Server/SparkFlow.Server.Api/SparkFlow.Server.Api.csproj" />
+    <Project Path="src/Server/SparkFlow.Server.Application/SparkFlow.Server.Application.csproj" />
+    <Project Path="src/Server/SparkFlow.Server.Contracts/SparkFlow.Server.Contracts.csproj" />
+    <Project Path="src/Server/SparkFlow.Server.Domain/SparkFlow.Server.Domain.csproj" />
+    <Project Path="src/Server/SparkFlow.Server.Infrastructure/SparkFlow.Server.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/SparkFlow.Shared.Configuration/SparkFlow.Shared.Configuration.csproj" />
+    <Project Path="src/Shared/SparkFlow.Shared.Core/SparkFlow.Shared.Core.csproj" />
+    <Project Path="src/Shared/SparkFlow.Shared.Logging/SparkFlow.Shared.Logging.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SparkFlow.Admin.UI.Tests/SparkFlow.Admin.UI.Tests.csproj" />
+    <Project Path="tests/SparkFlow.Agent.UnitTests/SparkFlow.Agent.UnitTests.csproj" />
+    <Project Path="tests/SparkFlow.ArchitectureTests/SparkFlow.ArchitectureTests.csproj" />
+    <Project Path="tests/SparkFlow.Client.UI.Tests/SparkFlow.Client.UI.Tests.csproj" />
+    <Project Path="tests/SparkFlow.IntegrationTests/SparkFlow.IntegrationTests.csproj" />
+    <Project Path="tests/SparkFlow.Server.UnitTests/SparkFlow.Server.UnitTests.csproj" />
+  </Folder>
+</Solution>

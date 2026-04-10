@@ -1,0 +1,103 @@
+<Styles
+    xmlns="https://github.com/avaloniaui"
+    xmlns:material="clr-namespace:Material.Icons.Avalonia;assembly=Material.Icons.Avalonia"
+    xmlns:suki="clr-namespace:SukiUI.Controls;assembly=SukiUI"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Style Selector="suki|SukiWindow Button.WindowControlsButton">
+        <Setter Property="Width" Value="30" />
+        <Setter Property="Height" Value="30" />
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+        <Setter Property="VerticalContentAlignment" Value="Stretch" />
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="CornerRadius" Value="8" />
+        <Setter Property="Foreground" Value="{DynamicResource SukiText}" />
+        <Setter Property="UseLayoutRounding" Value="True" />
+        <Setter Property="Transitions">
+            <Transitions>
+                <BrushTransition Duration="0:0:0.10" Property="Background" />
+                <BrushTransition Duration="0:0:0.10" Property="Foreground" />
+            </Transitions>
+        </Setter>
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Border
+                    Name="RootBorder"
+                    Width="{TemplateBinding Width}"
+                    Height="{TemplateBinding Height}"
+                    Padding="0"
+                    Background="{TemplateBinding Background}"
+                    BorderBrush="{TemplateBinding BorderBrush}"
+                    BorderThickness="{TemplateBinding BorderThickness}"
+                    CornerRadius="{TemplateBinding CornerRadius}"
+                    TextElement.Foreground="{TemplateBinding Foreground}">
+                    <Grid HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                        <ContentPresenter
+                            Name="PART_ContentPresenter"
+                            Margin="0"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            HorizontalContentAlignment="Center"
+                            VerticalContentAlignment="Center"
+                            RecognizesAccessKey="True"
+                            Content="{TemplateBinding Content}"
+                            ContentTemplate="{TemplateBinding ContentTemplate}" />
+                    </Grid>
+                </Border>
+            </ControlTemplate>
+        </Setter>
+
+        <Style Selector="^:pointerover, ^:flyout-open">
+            <Setter Property="Background" Value="{DynamicResource SukiPrimaryColor15}" />
+            <Setter Property="Foreground" Value="{DynamicResource SukiPrimaryColor150}" />
+        </Style>
+
+        <Style Selector="^:pressed:pointerover">
+            <Setter Property="Background" Value="{DynamicResource SukiPrimaryColor25}" />
+            <Setter Property="Foreground" Value="{DynamicResource SukiPrimaryColor150}" />
+        </Style>
+    </Style>
+
+    <Style Selector="suki|SukiWindow Button.WindowControlsButton PathIcon">
+        <Setter Property="Width" Value="10" />
+        <Setter Property="Height" Value="10" />
+        <Setter Property="Margin" Value="0" />
+        <Setter Property="HorizontalAlignment" Value="Center" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Setter Property="UseLayoutRounding" Value="True" />
+    </Style>
+
+    <Style Selector="suki|SukiWindow Button.WindowControlsButton material|MaterialIcon">
+        <Setter Property="Width" Value="14" />
+        <Setter Property="Height" Value="14" />
+        <Setter Property="Margin" Value="0" />
+        <Setter Property="HorizontalAlignment" Value="Center" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Setter Property="UseLayoutRounding" Value="True" />
+    </Style>
+
+    <Style Selector="suki|SukiWindow Button.WindowControlsButton.ThemeButton">
+        <Setter Property="Foreground" Value="{DynamicResource SukiAccentColor120}" />
+
+        <Style Selector="^:pointerover, ^:flyout-open">
+            <Setter Property="Background" Value="{DynamicResource SukiAccentColor15}" />
+            <Setter Property="Foreground" Value="{DynamicResource SukiAccentColor150}" />
+        </Style>
+
+        <Style Selector="^:pressed:pointerover">
+            <Setter Property="Background" Value="{DynamicResource SukiAccentColor25}" />
+            <Setter Property="Foreground" Value="{DynamicResource SukiAccentColor150}" />
+        </Style>
+    </Style>
+
+    <Style Selector="suki|SukiWindow Button.WindowControlsButton.Close:pointerover, suki|SukiWindow Button.WindowControlsButton.Close:flyout-open">
+        <Setter Property="Background" Value="#E81123" />
+        <Setter Property="Foreground" Value="White" />
+    </Style>
+
+    <Style Selector="suki|SukiWindow Button.WindowControlsButton.Close:pressed:pointerover">
+        <Setter Property="Background" Value="#C50F1F" />
+        <Setter Property="Foreground" Value="White" />
+    </Style>
+</Styles>

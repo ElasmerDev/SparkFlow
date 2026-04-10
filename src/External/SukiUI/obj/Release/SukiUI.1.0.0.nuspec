@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>SukiUI</id>
+    <version>1.0.0</version>
+    <authors>SukiUI</authors>
+    <icon>OIG.N5o-removebg-preview.png</icon>
+    <projectUrl>https://github.com/kikipoulet/SukiUI</projectUrl>
+    <description>Package Description</description>
+    <tags>avalonia avaloniaui ui theme sukiui</tags>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Avalonia" version="11.3.13" exclude="Build,Analyzers" />
+        <dependency id="Avalonia.Controls.ColorPicker" version="11.3.13" exclude="Build,Analyzers" />
+        <dependency id="Avalonia.Controls.DataGrid" version="11.3.13" exclude="Build,Analyzers" />
+        <dependency id="Avalonia.Skia" version="11.3.13" exclude="Build,Analyzers" />
+        <dependency id="Avalonia.Themes.Simple" version="11.3.13" exclude="Build,Analyzers" />
+        <dependency id="SkiaSharp" version="3.119.1" exclude="Build,Analyzers" />
+        <dependency id="SkiaSharp.NativeAssets.Linux" version="3.119.1" exclude="Build,Analyzers" />
+        <dependency id="System.Linq.Dynamic.Core" version="1.7.1" exclude="Build,Analyzers" />
+        <dependency id="System.Text.Json" version="10.0.2" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\bin\Release\netstandard2.0\SukiUI.dll" target="lib\netstandard2.0\SukiUI.dll" />
+    <file src="C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\bin\Release\netstandard2.0\SukiUI.xml" target="lib\netstandard2.0\SukiUI.xml" />
+    <file src="C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\OIG.N5o-removebg-preview.png" target="OIG.N5o-removebg-preview.png" />
+  </files>
+</package>

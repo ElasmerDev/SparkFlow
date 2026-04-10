@@ -1,0 +1,27 @@
+<Window
+    x:Class="SparkFlow.Client.Views.Windows.Accounts.AccountDashboardWindow"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:vm="clr-namespace:SparkFlow.Client.ViewModels.Windows.Accounts;assembly=SparkFlow.Client.ViewModels"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Width="820"
+    Height="520"
+    Title="Account Dashboard"
+    x:DataType="vm:AccountDashboardWindowViewModel">
+    <Grid Margin="20" RowDefinitions="Auto,*">
+        <TextBlock
+            FontSize="24"
+            FontWeight="Bold"
+            Text="{Binding ProfileId, StringFormat=Account Dashboard · {0}}" />
+        <Border
+            Grid.Row="1"
+            Margin="0,18,0,0"
+            Background="#1B1F2C"
+            CornerRadius="12"
+            Padding="18">
+            <TextBlock
+                Opacity="0.8"
+                Text="This account dashboard shell was migrated into the new client and is now ready for deeper feature wiring." 
+                TextWrapping="Wrap" />
+        </Border>
+    </Grid>
+</Window>

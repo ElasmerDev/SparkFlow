@@ -1,0 +1,54 @@
+<Application
+    x:Class="SparkFlow.Client.Desktop.App"
+    RequestedThemeVariant="Dark"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:accountsVm="clr-namespace:SparkFlow.Client.ViewModels.Pages.Accounts;assembly=SparkFlow.Client.ViewModels"
+    xmlns:accountsViews="clr-namespace:SparkFlow.Client.Views.Pages.Accounts;assembly=SparkFlow.Client.Views"
+    xmlns:homeVm="clr-namespace:SparkFlow.Client.ViewModels.Pages.Home;assembly=SparkFlow.Client.ViewModels"
+    xmlns:logsVm="clr-namespace:SparkFlow.Client.ViewModels.Pages.Logs;assembly=SparkFlow.Client.ViewModels"
+    xmlns:mi="clr-namespace:Material.Icons.Avalonia;assembly=Material.Icons.Avalonia"
+    xmlns:settingsVm="clr-namespace:SparkFlow.Client.ViewModels.Pages.Settings;assembly=SparkFlow.Client.ViewModels"
+    xmlns:sukiUi="clr-namespace:SukiUI;assembly=SukiUI"
+    xmlns:views="clr-namespace:SparkFlow.Client.Views.Pages;assembly=SparkFlow.Client.Views"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceInclude Source="avares://SparkFlow.Client.Desktop/Default_Theme/SukiWindowTheme.axaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+
+    <Application.DataTemplates>
+        <DataTemplate DataType="homeVm:HomePageViewModel">
+            <views:HomePageView />
+        </DataTemplate>
+        <DataTemplate DataType="homeVm:FeatureDetailPageViewModel">
+            <views:FeatureDetailPageView />
+        </DataTemplate>
+        <DataTemplate DataType="accountsVm:AccountsPageViewModel">
+            <accountsViews:AccountsPageView />
+        </DataTemplate>
+        <DataTemplate DataType="logsVm:LogsPageViewModel">
+            <views:LogsPageView />
+        </DataTemplate>
+        <DataTemplate DataType="settingsVm:SettingsPageViewModel">
+            <views:SettingsPageView />
+        </DataTemplate>
+    </Application.DataTemplates>
+
+    <Application.Styles>
+        <FluentTheme />
+        <mi:MaterialIconStyles />
+        <sukiUi:SukiTheme Locale="en-US" ThemeColor="Red" />
+        <StyleInclude Source="avares://SparkFlow.Client.Desktop/Default_Theme/WindowControlsButtonOverride.axaml" />
+
+        <Style Selector="Window">
+            <Setter Property="FontFamily" Value="Bahnschrift, Segoe UI, Tahoma" />
+        </Style>
+
+        <Style Selector="mi|MaterialIcon:not(.Flippable)">
+            <Setter Property="FlowDirection" Value="LeftToRight" />
+        </Style>
+    </Application.Styles>
+</Application>

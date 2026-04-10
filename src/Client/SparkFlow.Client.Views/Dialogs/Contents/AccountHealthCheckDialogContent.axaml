@@ -1,0 +1,142 @@
+<UserControl
+    Height="400"
+    Width="450"
+    mc:Ignorable="d"
+    x:Class="SparkFlow.Client.Views.Dialogs.Contents.AccountHealthCheckDialogContent"
+    x:DataType="contents:AccountHealthCheckDialogContentViewModel"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:contents="clr-namespace:SparkFlow.Client.ViewModels.Dialogs.Contents;assembly=SparkFlow.Client.ViewModels"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:health="clr-namespace:SparkFlow.Client.Views.Converters.Health"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:mi="clr-namespace:Material.Icons.Avalonia;assembly=Material.Icons.Avalonia"
+    xmlns:notification="clr-namespace:SparkFlow.Client.Views.Converters.Notification"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <UserControl.Resources>
+        <health:HealthStateToIconConverter x:Key="HealthStateToIconConverter" />
+        <health:HealthRowIconBrushConverter x:Key="HealthRowIconBrush" />
+        <notification:NotificationTypeToBackgroundConverter x:Key="NotifBgConv" />
+        <notification:NotificationTypeToForegroundConverter x:Key="NotifFgConv" />
+        <notification:NotificationTypeToIconConverter x:Key="NotifIconConv" />
+    </UserControl.Resources>
+
+    <UserControl.Styles>
+        <Style Selector="TextBlock.health-row">
+            <Setter Property="Foreground" Value="{DynamicResource SystemControlForegroundBaseHighBrush}" />
+        </Style>
+
+        <Style Selector="TextBlock.health-row[Tag=Ok]">
+            <Setter Property="Foreground" Value="{DynamicResource SystemAccentColorBrush}" />
+        </Style>
+
+        <Style Selector="TextBlock.health-row[Tag=Warning]">
+            <Setter Property="Foreground" Value="{DynamicResource SystemControlForegroundBaseMediumBrush}" />
+        </Style>
+
+        <Style Selector="TextBlock.health-row[Tag=Error]">
+            <Setter Property="Foreground" Value="{DynamicResource SystemControlForegroundBaseHighBrush}" />
+        </Style>
+    </UserControl.Styles>
+
+    <Grid Margin="20" RowDefinitions="Auto,*,Auto">
+        <StackPanel Spacing="10">
+            <Separator />
+        </StackPanel>
+
+        <ScrollViewer
+            Grid.Row="1"
+            HorizontalScrollBarVisibility="Disabled"
+            Margin="0,15,0,15"
+            VerticalScrollBarVisibility="Auto">
+            <StackPanel Spacing="20">
+                <Border
+                    Background="{Binding StatusNotifType, Converter={StaticResource NotifBgConv}}"
+                    CornerRadius="8"
+                    Padding="10">
+                    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="10">
+                        <TextBlock
+                            FontSize="16"
+                            Foreground="{Binding StatusNotifType, Converter={StaticResource NotifFgConv}}"
+                            Text="{Binding StatusNotifType, Converter={StaticResource NotifIconConv}}"
+                            VerticalAlignment="Center" />
+
+                        <TextBlock
+                            FontSize="12"
+                            FontWeight="Bold"
+                            Foreground="{Binding StatusNotifType, Converter={StaticResource NotifFgConv}}"
+                            Grid.Column="1"
+                            Text="{Binding StatusText}"
+                            VerticalAlignment="Center" />
+                    </Grid>
+                </Border>
+
+                <ItemsControl ItemsSource="{Binding Rows}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel Spacing="20" />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="contents:UiHealthRow">
+                            <Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto">
+                                <TextBlock
+                                    Classes="health-row"
+                                    Tag="{Binding State}"
+                                    Text="{Binding Title}"
+                                    VerticalAlignment="Center" />
+
+                                <mi:MaterialIcon
+                                    FontSize="16"
+                                    Foreground="{Binding State, Converter={StaticResource HealthRowIconBrush}}"
+                                    Grid.Column="1"
+                                    Grid.Row="0"
+                                    Height="16"
+                                    Kind="{Binding State, Converter={StaticResource HealthStateToIconConverter}}"
+                                    VerticalAlignment="Center"
+                                    Width="16" />
+
+                                <TextBlock
+                                    FontSize="11"
+                                    Foreground="{DynamicResource SystemControlForegroundBaseMediumBrush}"
+                                    Grid.Column="0"
+                                    Grid.ColumnSpan="2"
+                                    Grid.Row="1"
+                                    Opacity=".75"
+                                    Text="{Binding Message}"
+                                    TextWrapping="Wrap" />
+                            </Grid>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+        </ScrollViewer>
+
+        <Border Grid.Row="2" Padding="10,15,0,0">
+            <Grid ColumnDefinitions="*,Auto,Auto,Auto" ColumnSpacing="10">
+                <TextBlock
+                    FontSize="11"
+                    Foreground="{DynamicResource SystemControlForegroundBaseMediumBrush}"
+                    Opacity=".75"
+                    Text="{Binding LastCheckedText}"
+                    VerticalAlignment="Center" />
+
+                <Button
+                    Command="{Binding RecheckCommand}"
+                    Content="Recheck"
+                    Grid.Column="1" />
+
+                <Button
+                    Command="{Binding FixFirstCommand}"
+                    Content="Fix All"
+                    Grid.Column="2" />
+
+                <Button
+                    Command="{Binding CloseCommand}"
+                    Content="Close"
+                    Grid.Column="3" />
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

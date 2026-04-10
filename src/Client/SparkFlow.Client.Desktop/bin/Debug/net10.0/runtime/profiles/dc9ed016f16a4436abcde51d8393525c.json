@@ -1,0 +1,16 @@
+{
+  "id": "dc9ed016f16a4436abcde51d8393525c",
+  "name": "Account 2",
+  "active": false,
+  "instanceId": "1",
+  "adbSerial": null,
+  "binding": null,
+  "validationStatus": 0,
+  "validationError": null,
+  "validatedAt": null,
+  "gameId": "war_and_order",
+  "lastRun": null,
+  "createdAt": "2026-04-10T07:20:42.7006081+02:00",
+  "updatedAt": "2026-04-10T07:20:42.7017351+02:00",
+  "details": null
+}

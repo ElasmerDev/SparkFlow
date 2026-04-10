@@ -1,0 +1,7 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SparkFlow.Admin.Contracts</RootNamespace>
+    <AssemblyName>SparkFlow.Admin.Contracts</AssemblyName>
+  </PropertyGroup>
+</Project>
+

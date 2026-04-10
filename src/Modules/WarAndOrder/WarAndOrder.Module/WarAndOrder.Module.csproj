@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>WarAndOrder.Module</RootNamespace>
+    <AssemblyName>WarAndOrder</AssemblyName>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\External\SparkFlow.External.Adb\SparkFlow.External.Adb.csproj" />
+    <ProjectReference Include="..\..\..\External\SparkFlow.External.Emulator\SparkFlow.External.Emulator.csproj" />
+    <ProjectReference Include="..\..\..\Contracts\SparkFlow.GameContracts\SparkFlow.GameContracts.csproj" />
+    <ProjectReference Include="..\..\..\External\SparkFlow.External.Utilities\SparkFlow.External.Utilities.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SparkFlow.Client.UI.Tests</RootNamespace>
+    <AssemblyName>SparkFlow.Client.UI.Tests</AssemblyName>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Client\SparkFlow.Client.Desktop\SparkFlow.Client.Desktop.csproj" />
+    <ProjectReference Include="..\..\src\External\SparkFlow.External.Utilities\SparkFlow.External.Utilities.csproj" Aliases="ModernUtilities" />
+  </ItemGroup>
+</Project>

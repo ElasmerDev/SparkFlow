@@ -1,0 +1,20 @@
+{
+  "id": "c937c42142a94d038875d6fd82f31df1",
+  "name": "Account 1",
+  "active": true,
+  "instanceId": "0",
+  "adbSerial": "emulator-5554",
+  "binding": {
+    "boundGuid": null,
+    "androidId": null,
+    "lastKnownAdbSerial": null
+  },
+  "validationStatus": 0,
+  "validationError": null,
+  "validatedAt": null,
+  "gameId": "war_and_order",
+  "lastRun": null,
+  "createdAt": "2026-04-10T06:34:24.5658147+02:00",
+  "updatedAt": "2026-04-10T07:32:38.6611972+02:00",
+  "details": null
+}

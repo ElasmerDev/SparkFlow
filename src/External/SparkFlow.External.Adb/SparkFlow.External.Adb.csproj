@@ -1,0 +1,10 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SparkFlow.External.Adb</RootNamespace>
+    <AssemblyName>AdbLib</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SparkFlow.External.Utilities\SparkFlow.External.Utilities.csproj" />
+  </ItemGroup>
+</Project>
+

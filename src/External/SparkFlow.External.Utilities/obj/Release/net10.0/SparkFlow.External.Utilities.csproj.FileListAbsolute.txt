@@ -1,0 +1,15 @@
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\bin\Release\net10.0\UtiliLib.deps.json
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\bin\Release\net10.0\UtiliLib.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\bin\Release\net10.0\UtiliLib.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\bin\Release\net10.0\SettingsStore.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\bin\Release\net10.0\SettingsStore.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\obj\Release\net10.0\SparkFlow.External.Utilities.csproj.AssemblyReference.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\obj\Release\net10.0\SparkFlow.External.Utilities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\obj\Release\net10.0\SparkFlow.External.Utilities.AssemblyInfoInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\obj\Release\net10.0\SparkFlow.External.Utilities.AssemblyInfo.cs
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\obj\Release\net10.0\SparkFlow.External.Utilities.csproj.CoreCompileInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\obj\Release\net10.0\SparkFlo.D254DD25.Up2Date
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\obj\Release\net10.0\UtiliLib.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\obj\Release\net10.0\refint\UtiliLib.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\obj\Release\net10.0\UtiliLib.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SparkFlow.External.Utilities\obj\Release\net10.0\ref\UtiliLib.dll

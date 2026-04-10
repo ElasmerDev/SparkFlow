@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SparkFlow.Agent.Runtime</RootNamespace>
+    <AssemblyName>SparkFlow.Agent.Runtime</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SparkFlow.Agent.Infrastructure\SparkFlow.Agent.Infrastructure.csproj" />
+    <ProjectReference Include="..\SparkFlow.Agent.Contracts\SparkFlow.Agent.Contracts.csproj" Aliases="global,AgentContracts" />
+    <ProjectReference Include="..\..\Contracts\SparkFlow.GameContracts\SparkFlow.GameContracts.csproj" />
+    <ProjectReference Include="..\..\Shared\SparkFlow.Shared.Core\SparkFlow.Shared.Core.csproj" />
+    <ProjectReference Include="..\..\External\SparkFlow.External.Adb\SparkFlow.External.Adb.csproj" />
+    <ProjectReference Include="..\..\External\SparkFlow.External.Settings\SparkFlow.External.Settings.csproj" />
+  </ItemGroup>
+</Project>

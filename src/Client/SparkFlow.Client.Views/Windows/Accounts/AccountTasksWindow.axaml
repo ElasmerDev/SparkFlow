@@ -1,0 +1,27 @@
+<Window
+    x:Class="SparkFlow.Client.Views.Windows.Accounts.AccountTasksWindow"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:vm="clr-namespace:SparkFlow.Client.ViewModels.Windows.Accounts;assembly=SparkFlow.Client.ViewModels"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Width="820"
+    Height="520"
+    Title="Account Tasks"
+    x:DataType="vm:AccountTasksWindowViewModel">
+    <Grid Margin="20" RowDefinitions="Auto,*">
+        <TextBlock
+            FontSize="24"
+            FontWeight="Bold"
+            Text="{Binding ProfileId, StringFormat=Account Tasks · {0}}" />
+        <Border
+            Grid.Row="1"
+            Margin="0,18,0,0"
+            Background="#1B1F2C"
+            CornerRadius="12"
+            Padding="18">
+            <TextBlock
+                Opacity="0.8"
+                Text="This tasks window is part of the migrated account workflow and can now be expanded on the new client base." 
+                TextWrapping="Wrap" />
+        </Border>
+    </Grid>
+</Window>

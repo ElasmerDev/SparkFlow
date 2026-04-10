@@ -1,0 +1,11 @@
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Infrastructure\SparkFlow.Infrastructure.Messaging\bin\Debug\net10.0\SparkFlow.Infrastructure.Messaging.deps.json
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Infrastructure\SparkFlow.Infrastructure.Messaging\bin\Debug\net10.0\SparkFlow.Infrastructure.Messaging.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Infrastructure\SparkFlow.Infrastructure.Messaging\bin\Debug\net10.0\SparkFlow.Infrastructure.Messaging.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Infrastructure\SparkFlow.Infrastructure.Messaging\obj\Debug\net10.0\SparkFlow.Infrastructure.Messaging.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Infrastructure\SparkFlow.Infrastructure.Messaging\obj\Debug\net10.0\SparkFlow.Infrastructure.Messaging.AssemblyInfoInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Infrastructure\SparkFlow.Infrastructure.Messaging\obj\Debug\net10.0\SparkFlow.Infrastructure.Messaging.AssemblyInfo.cs
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Infrastructure\SparkFlow.Infrastructure.Messaging\obj\Debug\net10.0\SparkFlow.Infrastructure.Messaging.csproj.CoreCompileInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Infrastructure\SparkFlow.Infrastructure.Messaging\obj\Debug\net10.0\SparkFlow.Infrastructure.Messaging.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Infrastructure\SparkFlow.Infrastructure.Messaging\obj\Debug\net10.0\refint\SparkFlow.Infrastructure.Messaging.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Infrastructure\SparkFlow.Infrastructure.Messaging\obj\Debug\net10.0\SparkFlow.Infrastructure.Messaging.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Infrastructure\SparkFlow.Infrastructure.Messaging\obj\Debug\net10.0\ref\SparkFlow.Infrastructure.Messaging.dll

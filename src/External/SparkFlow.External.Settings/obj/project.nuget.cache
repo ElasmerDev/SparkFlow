@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "G4JWH4vHJbc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\hamad\\OneDrive\\Documents\\Playground\\SparkFlow\\src\\External\\SparkFlow.External.Settings\\SparkFlow.External.Settings.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hamad\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

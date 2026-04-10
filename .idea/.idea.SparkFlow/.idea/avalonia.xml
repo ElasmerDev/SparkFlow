@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="src/Admin/SparkFlow.Admin.Desktop/MainWindow.axaml" value="src/Admin/SparkFlow.Admin.Desktop/SparkFlow.Admin.Desktop.csproj" />
+        <entry key="src/Client/SparkFlow.Client.Desktop/MainWindow.axaml" value="src/Client/SparkFlow.Client.Desktop/SparkFlow.Client.Desktop.csproj" />
+        <entry key="src/Client/SparkFlow.Client.Views/Dialogs/Contents/AccountHealthCheckDialogContent.axaml" value="src/Client/SparkFlow.Client.Desktop/SparkFlow.Client.Desktop.csproj" />
+        <entry key="src/Client/SparkFlow.Client.Views/Pages/HomePageView.axaml" value="src/Client/SparkFlow.Client.Desktop/SparkFlow.Client.Desktop.csproj" />
+      </map>
+    </option>
+  </component>
+</project>

@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SparkFlow.Agent.Infrastructure</RootNamespace>
+    <AssemblyName>SparkFlow.Agent.Infrastructure</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SparkFlow.Agent.Contracts\SparkFlow.Agent.Contracts.csproj" />
+    <ProjectReference Include="..\..\Client\SparkFlow.Client.Contracts\SparkFlow.Client.Contracts.csproj" />
+    <ProjectReference Include="..\..\Shared\SparkFlow.Shared.Core\SparkFlow.Shared.Core.csproj" />
+    <ProjectReference Include="..\..\Shared\SparkFlow.Shared.Logging\SparkFlow.Shared.Logging.csproj" />
+    <ProjectReference Include="..\..\Contracts\SparkFlow.GameContracts\SparkFlow.GameContracts.csproj" />
+    <ProjectReference Include="..\..\External\SparkFlow.External.Adb\SparkFlow.External.Adb.csproj" />
+    <ProjectReference Include="..\..\External\SparkFlow.External.DeviceBinding\SparkFlow.External.DeviceBinding.csproj" />
+    <ProjectReference Include="..\..\External\SparkFlow.External.Emulator\SparkFlow.External.Emulator.csproj" />
+    <ProjectReference Include="..\..\External\SparkFlow.External.Settings\SparkFlow.External.Settings.csproj" />
+    <ProjectReference Include="..\..\Modules\WarAndOrder\WarAndOrder.Module\WarAndOrder.Module.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+</Project>

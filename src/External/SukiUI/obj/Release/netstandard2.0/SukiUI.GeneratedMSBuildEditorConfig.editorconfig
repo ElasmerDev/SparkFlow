@@ -1,0 +1,327 @@
+is_global = true
+build_property.AvaloniaNameGeneratorIsEnabled = true
+build_property.AvaloniaNameGeneratorBehavior = InitializeComponent
+build_property.AvaloniaNameGeneratorDefaultFieldModifier = internal
+build_property.AvaloniaNameGeneratorFilterByPath = *
+build_property.AvaloniaNameGeneratorFilterByNamespace = *
+build_property.AvaloniaNameGeneratorViewFileNamingStrategy = NamespaceAndClassName
+build_property.AvaloniaNameGeneratorAttachDevTools = true
+build_property.RootNamespace = SukiUI
+build_property.ProjectDir = C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/ColorTheme/Dark.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/ColorTheme/Light.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/BusyArea.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/CircleProgressBar.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/CodeView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/ContentExpandControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Experimental/ChatUI/ChatUI.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Experimental/DesktopEnvironment/InternalWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Experimental/DesktopEnvironment/SukiDesktopEnvironment.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Experimental/DesktopEnvironment/WindowManager.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Gauges/HorizontalBarMeter/HorizontalBarMeterStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Gauges/RadialGauge/RadialGaugeStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Gauges/VerticalBarMeter/VerticalBarMeterStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/GlassMorphism/GlassCard.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/GlassMorphism/GlassCardLiquidStyle.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/GlassMorphism/SukiBlurBackground.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/GroupBox.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Hosts/SukiDialogHost.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Hosts/SukiMessageBoxHost.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Hosts/SukiToastHost.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/InfoBadge.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/InfoBar.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/PropertyGrid/PropertyGrid.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/PropertyGrid/PropertyGridDialog.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/PropertyGrid/PropertyGridTemplateSelector.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/PropertyGrid/PropertyGridWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Settings/SettingsLayout.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Stepper.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/SukiDialog.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/SukiMainHost.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/SukiSideMenu.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/SukiSideMenuItem.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/SukiStackPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/SukiToast.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/SukiTransitioningContentControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/SukiWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Touch/MobileNumberPicker/MobileNumberPicker.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Touch/MobileNumberPicker/MobileNumberPickerPopup.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Touch/MobilePicker/MobilePicker.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Touch/MobilePicker/MobilePickerPopUp.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/Touch/TouchNavigationStack.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Controls/WaveProgress.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Locale/de-de.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Locale/en-us.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Locale/es-es.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Locale/fr-fr.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Locale/it-it.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Locale/ja-jp.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Locale/nl-nl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Locale/pt-pt.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Locale/ru-ru.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Locale/zh-cn.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/AutoCompleteBoxStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/Button.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/ButtonLoadingStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/CalendarDatePickerStyle.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/Calendar/Calendar.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/Calendar/CalendarButton.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/Calendar/CalendarDayButton.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/Calendar/CalendarItem.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/CheckBoxStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/ColorPickerStyle.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/ComboBoxItemStyle.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/ContextMenu.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/DataGridStyle.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/DatePicker.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/DropDownButton.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/Expander.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/FlyoutPresenter.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/GridSplitterStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/HyperlinkButton.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/Index.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/ListBoxItemStyle.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/ManagedFileChooser.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/Menu.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/MenuFlyoutPresenter.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/MenuItem.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/NotificationCardStyle.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/NotificationStyle.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/NumericUpDown.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/PathIcon.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/ProgressBar.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/ScrollBarStyle.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/ScrollViewerStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/Separator.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/SettingsLayoutStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/Shadcn/BlackWhiteTheme.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/Shadcn/ShadDarkStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/SplitButton.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/SplitView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/TabControl.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/TabItem.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/TextBlock.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/TextBox.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/TextResetButton.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/TextStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/TimePickerStyle.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/ToggleButton.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/ToggleSwitch.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/ToolTipStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/TouchStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/TouchStyles/SettingsLayoutMenuChipStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/TouchStyles/TouchCheckBoxStyle.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/hamad/OneDrive/Documents/Playground/SparkFlow/src/External/SukiUI/Theme/TouchStyles/TouchStyles.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

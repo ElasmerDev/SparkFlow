@@ -1,0 +1,59 @@
+<UserControl
+    x:Class="SparkFlow.Client.Views.Notifications.NotificationHost"
+    x:DataType="vm:NotificationHostViewModel"
+    x:Name="Root"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:notifications="clr-namespace:SparkFlow.External.Utilities.Notifications;assembly=UtiliLib"
+    xmlns:vm="clr-namespace:SparkFlow.Client.ViewModels.Notifications;assembly=SparkFlow.Client.ViewModels"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <UserControl.DataContext>
+        <vm:NotificationHostViewModel />
+    </UserControl.DataContext>
+
+    <ItemsControl ItemsSource="{Binding Items}">
+        <ItemsControl.ItemsPanel>
+            <ItemsPanelTemplate>
+                <StackPanel Spacing="8" />
+            </ItemsPanelTemplate>
+        </ItemsControl.ItemsPanel>
+
+        <ItemsControl.ItemTemplate>
+            <DataTemplate x:DataType="notifications:NotificationItem">
+                <Border
+                    Background="#2E3348"
+                    BorderBrush="#5B617E"
+                    BorderThickness="1"
+                    CornerRadius="10"
+                    Padding="12"
+                    Width="360">
+                    <Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto">
+                        <TextBlock
+                            FontSize="14"
+                            FontWeight="SemiBold"
+                            Text="{Binding Title}" />
+
+                        <Button
+                            Background="Transparent"
+                            BorderThickness="0"
+                            Command="{Binding CloseCommand, ElementName=Root}"
+                            CommandParameter="{Binding}"
+                            Content="x"
+                            Grid.Column="1"
+                            Grid.Row="0"
+                            Padding="6,2" />
+
+                        <TextBlock
+                            Grid.Column="0"
+                            Grid.ColumnSpan="2"
+                            Grid.Row="1"
+                            Margin="0,8,0,0"
+                            Opacity="0.92"
+                            Text="{Binding Message}"
+                            TextWrapping="Wrap" />
+                    </Grid>
+                </Border>
+            </DataTemplate>
+        </ItemsControl.ItemTemplate>
+    </ItemsControl>
+</UserControl>

@@ -1,0 +1,7 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SparkFlow.Infrastructure.Messaging</RootNamespace>
+    <AssemblyName>SparkFlow.Infrastructure.Messaging</AssemblyName>
+  </PropertyGroup>
+</Project>
+

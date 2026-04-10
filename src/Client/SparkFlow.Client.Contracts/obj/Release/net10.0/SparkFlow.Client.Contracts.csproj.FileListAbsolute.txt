@@ -1,0 +1,15 @@
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\bin\Release\net10.0\SparkFlow.Client.Contracts.deps.json
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\bin\Release\net10.0\SparkFlow.Client.Contracts.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\bin\Release\net10.0\SparkFlow.Client.Contracts.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\bin\Release\net10.0\SettingsStore.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\bin\Release\net10.0\SettingsStore.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\obj\Release\net10.0\SparkFlow.Client.Contracts.csproj.AssemblyReference.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\obj\Release\net10.0\SparkFlow.Client.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\obj\Release\net10.0\SparkFlow.Client.Contracts.AssemblyInfoInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\obj\Release\net10.0\SparkFlow.Client.Contracts.AssemblyInfo.cs
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\obj\Release\net10.0\SparkFlow.Client.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\obj\Release\net10.0\SparkFlo.6E67DD69.Up2Date
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\obj\Release\net10.0\SparkFlow.Client.Contracts.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\obj\Release\net10.0\refint\SparkFlow.Client.Contracts.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\obj\Release\net10.0\SparkFlow.Client.Contracts.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Client\SparkFlow.Client.Contracts\obj\Release\net10.0\ref\SparkFlow.Client.Contracts.dll

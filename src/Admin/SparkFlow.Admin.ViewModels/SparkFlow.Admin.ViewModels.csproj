@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SparkFlow.Admin.ViewModels</RootNamespace>
+    <AssemblyName>SparkFlow.Admin.ViewModels</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SparkFlow.Admin.Contracts\SparkFlow.Admin.Contracts.csproj" />
+  </ItemGroup>
+</Project>

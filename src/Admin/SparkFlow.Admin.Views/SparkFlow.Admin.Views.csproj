@@ -1,0 +1,7 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SparkFlow.Admin.Views</RootNamespace>
+    <AssemblyName>SparkFlow.Admin.Views</AssemblyName>
+  </PropertyGroup>
+</Project>
+

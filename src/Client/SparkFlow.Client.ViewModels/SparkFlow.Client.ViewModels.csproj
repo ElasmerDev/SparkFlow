@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SparkFlow.Client.ViewModels</RootNamespace>
+    <AssemblyName>SparkFlow.Client.ViewModels</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" />
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+    <PackageReference Include="Material.Icons.Avalonia" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SparkFlow.Client.Contracts\SparkFlow.Client.Contracts.csproj" />
+    <ProjectReference Include="..\..\Agent\SparkFlow.Agent.Contracts\SparkFlow.Agent.Contracts.csproj" />
+    <ProjectReference Include="..\..\Agent\SparkFlow.Agent.Infrastructure\SparkFlow.Agent.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\External\SukiUI\SukiUI.csproj" />
+    <ProjectReference Include="..\..\Shared\SparkFlow.Shared.Core\SparkFlow.Shared.Core.csproj" />
+    <ProjectReference Include="..\..\External\SparkFlow.External.Adb\SparkFlow.External.Adb.csproj" />
+    <ProjectReference Include="..\..\External\SparkFlow.External.Emulator\SparkFlow.External.Emulator.csproj" />
+    <ProjectReference Include="..\..\Modules\WarAndOrder\WarAndOrder.Module\WarAndOrder.Module.csproj" />
+    <ProjectReference Include="..\..\External\SparkFlow.External.Settings\SparkFlow.External.Settings.csproj" />
+    <ProjectReference Include="..\..\External\SparkFlow.External.Utilities\SparkFlow.External.Utilities.csproj" />
+    <ProjectReference Include="..\..\Shared\SparkFlow.Shared.Logging\SparkFlow.Shared.Logging.csproj" />
+  </ItemGroup>
+</Project>

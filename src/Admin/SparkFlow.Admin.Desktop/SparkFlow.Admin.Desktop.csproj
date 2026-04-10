@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SparkFlow.Admin.Desktop</RootNamespace>
+    <AssemblyName>SparkFlow.Admin.Desktop</AssemblyName>
+    <ApplicationManifest>..\..\..\build\windows\require-administrator.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" />
+    <PackageReference Include="Avalonia.Desktop" />
+    <PackageReference Include="Avalonia.Themes.Fluent" />
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SparkFlow.Admin.ViewModels\SparkFlow.Admin.ViewModels.csproj" />
+    <ProjectReference Include="..\SparkFlow.Admin.Views\SparkFlow.Admin.Views.csproj" />
+    <ProjectReference Include="..\SparkFlow.Admin.ServerClient\SparkFlow.Admin.ServerClient.csproj" />
+    <ProjectReference Include="..\..\External\SparkFlow.External.Settings\SparkFlow.External.Settings.csproj" />
+    <ProjectReference Include="..\..\Shared\SparkFlow.Shared.Logging\SparkFlow.Shared.Logging.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+</Project>

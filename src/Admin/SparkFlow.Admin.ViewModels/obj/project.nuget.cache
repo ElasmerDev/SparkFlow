@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Lkqr5/ExT2w=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\hamad\\OneDrive\\Documents\\Playground\\SparkFlow\\src\\Admin\\SparkFlow.Admin.ViewModels\\SparkFlow.Admin.ViewModels.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hamad\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.0\\communitytoolkit.mvvm.8.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}

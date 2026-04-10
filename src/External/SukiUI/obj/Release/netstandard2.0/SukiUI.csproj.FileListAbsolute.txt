@@ -1,0 +1,14 @@
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\bin\Release\netstandard2.0\SukiUI.deps.json
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\bin\Release\netstandard2.0\SukiUI.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\bin\Release\netstandard2.0\SukiUI.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\bin\Release\netstandard2.0\SukiUI.xml
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\obj\Release\netstandard2.0\SukiUI.csproj.AssemblyReference.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\obj\Release\netstandard2.0\Avalonia\Resources.Inputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\obj\Release\netstandard2.0\Avalonia\resources
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\obj\Release\netstandard2.0\SukiUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\obj\Release\netstandard2.0\SukiUI.AssemblyInfoInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\obj\Release\netstandard2.0\SukiUI.AssemblyInfo.cs
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\obj\Release\netstandard2.0\SukiUI.csproj.CoreCompileInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\obj\Release\netstandard2.0\SukiUI.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\obj\Release\netstandard2.0\SukiUI.xml
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\External\SukiUI\obj\Release\netstandard2.0\SukiUI.pdb

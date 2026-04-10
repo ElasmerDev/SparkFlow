@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SparkFlow.Client.Views</RootNamespace>
+    <AssemblyName>SparkFlow.Client.Views</AssemblyName>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" />
+    <PackageReference Include="Material.Icons.Avalonia" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SparkFlow.Client.ViewModels\SparkFlow.Client.ViewModels.csproj" />
+    <ProjectReference Include="..\..\External\SukiUI\SukiUI.csproj" />
+    <ProjectReference Include="..\..\External\SparkFlow.External.Utilities\SparkFlow.External.Utilities.csproj" />
+  </ItemGroup>
+</Project>
+

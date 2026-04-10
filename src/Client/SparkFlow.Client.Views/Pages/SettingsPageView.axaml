@@ -1,0 +1,37 @@
+<UserControl
+    x:Class="SparkFlow.Client.Views.Pages.SettingsPageView"
+    x:DataType="settings:SettingsPageViewModel"
+    d:DesignHeight="650"
+    d:DesignWidth="1100"
+    mc:Ignorable="d"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:settings="clr-namespace:SparkFlow.Client.ViewModels.Pages.Settings;assembly=SparkFlow.Client.ViewModels"
+    xmlns:suki="clr-namespace:SukiUI.Controls;assembly=SukiUI"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <ScrollViewer Padding="18">
+        <StackPanel Spacing="16">
+            <suki:GlassCard CornerRadius="16" Padding="16">
+                <StackPanel Spacing="10">
+                    <TextBlock
+                        FontSize="16"
+                        FontWeight="SemiBold"
+                        Text="Setup Wizard" />
+
+                    <TextBlock
+                        Opacity="0.85"
+                        Text="Re-run the setup wizard to review and validate the environment. This does not change security settings automatically."
+                        TextWrapping="Wrap" />
+
+                    <TextBlock
+                        FontSize="12"
+                        Opacity="0.7"
+                        Text="Tip: If the runner is currently active, stop it before re-running the wizard."
+                        TextWrapping="Wrap" />
+                </StackPanel>
+            </suki:GlassCard>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

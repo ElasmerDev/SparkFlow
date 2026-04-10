@@ -1,0 +1,15 @@
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\bin\Debug\net10.0\SparkFlow.Admin.ViewModels.deps.json
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\bin\Debug\net10.0\SparkFlow.Admin.ViewModels.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\bin\Debug\net10.0\SparkFlow.Admin.ViewModels.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\bin\Debug\net10.0\SparkFlow.Admin.Contracts.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\bin\Debug\net10.0\SparkFlow.Admin.Contracts.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\obj\Debug\net10.0\SparkFlow.Admin.ViewModels.csproj.AssemblyReference.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\obj\Debug\net10.0\SparkFlow.Admin.ViewModels.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\obj\Debug\net10.0\SparkFlow.Admin.ViewModels.AssemblyInfoInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\obj\Debug\net10.0\SparkFlow.Admin.ViewModels.AssemblyInfo.cs
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\obj\Debug\net10.0\SparkFlow.Admin.ViewModels.csproj.CoreCompileInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\obj\Debug\net10.0\SparkFlo.1BC89147.Up2Date
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\obj\Debug\net10.0\SparkFlow.Admin.ViewModels.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\obj\Debug\net10.0\refint\SparkFlow.Admin.ViewModels.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\obj\Debug\net10.0\SparkFlow.Admin.ViewModels.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ViewModels\obj\Debug\net10.0\ref\SparkFlow.Admin.ViewModels.dll

@@ -1,0 +1,26 @@
+﻿{
+  "schemaVersion": 1,
+  "settings": {
+    "SizeWidth": 1280,
+    "SizeHeight": 720,
+    "SelectedProfile": "dc9ed016f16a4436abcde51d8393525c",
+    "AutoRestartEnabled": true,
+    "PreferredTheme": "Dark",
+    "LockWindowClientToAndroidResolution": true,
+    "EmulatorWindowWidth": 400,
+    "EmulatorWindowHeight": 652,
+    "EmulatorAndroidWidth": 400,
+    "EmulatorAndroidHeight": 652,
+    "EmulatorAndroidDpi": 120,
+    "LdAdbEnabledOnce": true,
+    "TimeoutEmulatorStart": 45,
+    "TimeoutAndroidBoot": 240,
+    "TimeoutFirstImage": 45,
+    "TimeoutActivity": 40,
+    "TimeoutSameScreen": 180,
+    "TimeoutMaxAction": 30,
+    "BootingDelay": 10,
+    "TimeoutAutoBindSerialSec": 45,
+    "BootingDelayAutoBindSec": 10
+  }
+}

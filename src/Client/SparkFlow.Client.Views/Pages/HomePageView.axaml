@@ -1,0 +1,130 @@
+<UserControl
+    x:Class="SparkFlow.Client.Views.Pages.HomePageView"
+    x:Name="Root"
+    x:DataType="home:HomePageViewModel"
+    d:DesignHeight="450"
+    d:DesignWidth="800"
+    mc:Ignorable="d"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:home="clr-namespace:SparkFlow.Client.ViewModels.Pages.Home;assembly=SparkFlow.Client.ViewModels"
+    xmlns:mi="clr-namespace:Material.Icons.Avalonia;assembly=Material.Icons.Avalonia"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:suki="https://github.com/kikipoulet/SukiUI"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid>
+        <ScrollViewer
+            IsVisible="{Binding IsOverviewVisible}"
+            Padding="20,20,20,0">
+            <StackPanel Spacing="20">
+                <StackPanel Spacing="10">
+                    <TextBlock
+                        FontSize="22"
+                        FontWeight="Bold"
+                        Text="{Binding AppInfo.AppTitle}" />
+
+                    <TextBlock
+                        FontSize="14"
+                        Opacity="0.65"
+                        Text="The AI-powered tool for professional management of your strategic game accounts." />
+
+                    <Separator />
+                </StackPanel>
+
+                <ItemsControl ItemsSource="{Binding Features}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <WrapPanel />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="home:FeatureCardViewModel">
+                            <Button
+                                Background="Transparent"
+                                BorderBrush="Transparent"
+                                BorderThickness="0"
+                                Command="{Binding OpenCommand}"
+                                Cursor="Hand"
+                                HorizontalContentAlignment="Stretch"
+                                Padding="0"
+                                VerticalContentAlignment="Stretch">
+                                <Grid
+                                    Height="170"
+                                    Margin="5"
+                                    Width="230">
+                                    <suki:GlassCard
+                                        CornerRadius="12"
+                                        Padding="15">
+                                        <suki:GlassCard.Styles>
+                                            <Style Selector="suki|GlassCard:pointerover">
+                                                <Setter Property="Opacity" Value="0.92" />
+                                            </Style>
+                                        </suki:GlassCard.Styles>
+
+                                        <Grid RowDefinitions="Auto,Auto,*,Auto">
+                                            <TextBlock
+                                                FontSize="16"
+                                                FontWeight="SemiBold"
+                                                HorizontalAlignment="Center"
+                                                Text="{Binding Name}" />
+
+                                            <Separator Grid.Row="1" />
+
+                                            <TextBlock
+                                                Grid.Row="2"
+                                                FontSize="13"
+                                                Opacity="0.85"
+                                                Text="{Binding Description}"
+                                                TextAlignment="Center"
+                                                TextWrapping="Wrap"
+                                                VerticalAlignment="Center" />
+
+                                            <StackPanel
+                                                Grid.Row="3"
+                                                HorizontalAlignment="Center"
+                                                Orientation="Horizontal"
+                                                Spacing="6">
+                                                <TextBlock
+                                                    FontSize="11"
+                                                    FontWeight="SemiBold"
+                                                    Opacity="0.75"
+                                                    Text="{Binding OpenHint}" />
+
+                                                <mi:MaterialIcon
+                                                    Height="14"
+                                                    Kind="ArrowRight"
+                                                    Opacity="0.75"
+                                                    Width="14" />
+                                            </StackPanel>
+                                        </Grid>
+                                    </suki:GlassCard>
+
+                                    <Border
+                                        Background="{Binding BadgeBackground}"
+                                        CornerRadius="10"
+                                        HorizontalAlignment="Right"
+                                        IsVisible="{Binding HasBadge}"
+                                        Margin="0,6,6,0"
+                                        Padding="6,2"
+                                        VerticalAlignment="Top">
+                                        <TextBlock
+                                            FontSize="10"
+                                            FontWeight="Bold"
+                                            Foreground="{Binding BadgeForeground}"
+                                            Text="{Binding BadgeText}" />
+                                    </Border>
+                                </Grid>
+                            </Button>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+        </ScrollViewer>
+
+        <ContentControl
+            Content="{Binding ActiveFeaturePage}"
+            IsVisible="{Binding IsFeaturePageOpen}" />
+    </Grid>
+</UserControl>

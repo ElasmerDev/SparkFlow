@@ -1,0 +1,11 @@
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Server\SparkFlow.Server.Contracts\bin\Debug\net10.0\SparkFlow.Server.Contracts.deps.json
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Server\SparkFlow.Server.Contracts\bin\Debug\net10.0\SparkFlow.Server.Contracts.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Server\SparkFlow.Server.Contracts\bin\Debug\net10.0\SparkFlow.Server.Contracts.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Server\SparkFlow.Server.Contracts\obj\Debug\net10.0\SparkFlow.Server.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Server\SparkFlow.Server.Contracts\obj\Debug\net10.0\SparkFlow.Server.Contracts.AssemblyInfoInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Server\SparkFlow.Server.Contracts\obj\Debug\net10.0\SparkFlow.Server.Contracts.AssemblyInfo.cs
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Server\SparkFlow.Server.Contracts\obj\Debug\net10.0\SparkFlow.Server.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Server\SparkFlow.Server.Contracts\obj\Debug\net10.0\SparkFlow.Server.Contracts.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Server\SparkFlow.Server.Contracts\obj\Debug\net10.0\refint\SparkFlow.Server.Contracts.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Server\SparkFlow.Server.Contracts\obj\Debug\net10.0\SparkFlow.Server.Contracts.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Server\SparkFlow.Server.Contracts\obj\Debug\net10.0\ref\SparkFlow.Server.Contracts.dll

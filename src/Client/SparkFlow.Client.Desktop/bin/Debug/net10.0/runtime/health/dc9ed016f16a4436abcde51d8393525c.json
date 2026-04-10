@@ -1,0 +1,29 @@
+{
+  "ProfileId": "dc9ed016f16a4436abcde51d8393525c",
+  "CheckedAt": "2026-04-10T07:20:49.1520041+02:00",
+  "Status": 3,
+  "Issues": [
+    {
+      "ItemId": 0,
+      "Code": "health.Adb_SerialPresent.missing",
+      "Title": "ADB Serial not bound",
+      "Details": "Profile has no AdbSerial. Run Bind step to auto-bind.",
+      "Severity": 2,
+      "FixKind": 1,
+      "FixTitle": null,
+      "ManualSteps": "1) Run HealthCheck FixAll.\n2) Ensure InstanceId exists and emulator can start.\n3) Recheck.",
+      "CreatedAtUtc": "2026-04-10T05:20:49.1512448+00:00"
+    },
+    {
+      "ItemId": 0,
+      "Code": "health.BindAdbSerialFromInstance.serial_missing",
+      "Title": "No ADB serial bound",
+      "Details": "Profile has InstanceId=\u00271\u0027 but AdbSerial is empty. Auto-bind is available.",
+      "Severity": 2,
+      "FixKind": 2,
+      "FixTitle": null,
+      "ManualSteps": null,
+      "CreatedAtUtc": "2026-04-10T05:20:49.1474016+00:00"
+    }
+  ]
+}

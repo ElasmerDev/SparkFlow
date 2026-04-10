@@ -1,0 +1,11 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SparkFlow.Agent.Contracts</RootNamespace>
+    <AssemblyName>SparkFlow.Agent.Contracts</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Contracts\SparkFlow.GameContracts\SparkFlow.GameContracts.csproj" />
+    <ProjectReference Include="..\..\External\SparkFlow.External.Emulator\SparkFlow.External.Emulator.csproj" />
+  </ItemGroup>
+</Project>
+

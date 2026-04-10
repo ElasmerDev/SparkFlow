@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SparkFlow.Client.AgentClient</RootNamespace>
+    <AssemblyName>SparkFlow.Client.AgentClient</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Agent\SparkFlow.Agent.Contracts\SparkFlow.Agent.Contracts.csproj" />
+    <ProjectReference Include="..\..\Server\SparkFlow.Server.Contracts\SparkFlow.Server.Contracts.csproj" />
+  </ItemGroup>
+</Project>

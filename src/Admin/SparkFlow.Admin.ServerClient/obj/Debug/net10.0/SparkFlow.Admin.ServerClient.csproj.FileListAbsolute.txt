@@ -1,0 +1,15 @@
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\bin\Debug\net10.0\SparkFlow.Admin.ServerClient.deps.json
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\bin\Debug\net10.0\SparkFlow.Admin.ServerClient.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\bin\Debug\net10.0\SparkFlow.Admin.ServerClient.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\bin\Debug\net10.0\SparkFlow.Server.Contracts.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\bin\Debug\net10.0\SparkFlow.Server.Contracts.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\obj\Debug\net10.0\SparkFlow.Admin.ServerClient.csproj.AssemblyReference.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\obj\Debug\net10.0\SparkFlow.Admin.ServerClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\obj\Debug\net10.0\SparkFlow.Admin.ServerClient.AssemblyInfoInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\obj\Debug\net10.0\SparkFlow.Admin.ServerClient.AssemblyInfo.cs
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\obj\Debug\net10.0\SparkFlow.Admin.ServerClient.csproj.CoreCompileInputs.cache
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\obj\Debug\net10.0\SparkFlo.2311FAFE.Up2Date
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\obj\Debug\net10.0\SparkFlow.Admin.ServerClient.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\obj\Debug\net10.0\refint\SparkFlow.Admin.ServerClient.dll
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\obj\Debug\net10.0\SparkFlow.Admin.ServerClient.pdb
+C:\Users\hamad\OneDrive\Documents\Playground\SparkFlow\src\Admin\SparkFlow.Admin.ServerClient\obj\Debug\net10.0\ref\SparkFlow.Admin.ServerClient.dll

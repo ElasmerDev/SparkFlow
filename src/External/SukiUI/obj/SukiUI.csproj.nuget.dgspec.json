@@ -1,0 +1,190 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\hamad\\OneDrive\\Documents\\Playground\\SparkFlow\\src\\External\\SukiUI\\SukiUI.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\hamad\\OneDrive\\Documents\\Playground\\SparkFlow\\src\\External\\SukiUI\\SukiUI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\hamad\\OneDrive\\Documents\\Playground\\SparkFlow\\src\\External\\SukiUI\\SukiUI.csproj",
+        "projectName": "SukiUI",
+        "projectPath": "C:\\Users\\hamad\\OneDrive\\Documents\\Playground\\SparkFlow\\src\\External\\SukiUI\\SukiUI.csproj",
+        "packagesPath": "C:\\Users\\hamad\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\hamad\\OneDrive\\Documents\\Playground\\SparkFlow\\src\\External\\SukiUI\\obj\\",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\hamad\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.0": {
+            "targetAlias": "netstandard2.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "netstandard2.0": {
+          "targetAlias": "netstandard2.0",
+          "dependencies": {
+            "Avalonia": {
+              "target": "Package",
+              "version": "[11.3.13, )",
+              "versionCentrallyManaged": true
+            },
+            "Avalonia.Controls.ColorPicker": {
+              "target": "Package",
+              "version": "[11.3.13, )",
+              "versionCentrallyManaged": true
+            },
+            "Avalonia.Controls.DataGrid": {
+              "target": "Package",
+              "version": "[11.3.13, )",
+              "versionCentrallyManaged": true
+            },
+            "Avalonia.Skia": {
+              "target": "Package",
+              "version": "[11.3.13, )",
+              "versionCentrallyManaged": true
+            },
+            "Avalonia.Themes.Simple": {
+              "target": "Package",
+              "version": "[11.3.13, )",
+              "versionCentrallyManaged": true
+            },
+            "NETStandard.Library": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.0.3, )",
+              "autoReferenced": true
+            },
+            "SkiaSharp": {
+              "target": "Package",
+              "version": "[3.119.1, )",
+              "versionCentrallyManaged": true
+            },
+            "SkiaSharp.NativeAssets.Linux": {
+              "target": "Package",
+              "version": "[3.119.1, )",
+              "versionCentrallyManaged": true
+            },
+            "System.Linq.Dynamic.Core": {
+              "target": "Package",
+              "version": "[1.7.1, )",
+              "versionCentrallyManaged": true
+            },
+            "System.Text.Json": {
+              "target": "Package",
+              "version": "[10.0.2, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "AspNetCoreRateLimit": "5.0.0",
+            "Avalonia": "11.3.13",
+            "Avalonia.AvaloniaEdit": "11.4.1",
+            "Avalonia.Controls.ColorPicker": "11.3.13",
+            "Avalonia.Controls.DataGrid": "11.3.13",
+            "Avalonia.Desktop": "11.3.13",
+            "Avalonia.Diagnostics": "11.3.13",
+            "Avalonia.Fonts.Inter": "11.3.13",
+            "Avalonia.LinuxFramebuffer": "11.3.13",
+            "Avalonia.Skia": "11.3.13",
+            "Avalonia.Themes.Fluent": "11.3.13",
+            "Avalonia.Themes.Simple": "11.3.13",
+            "AvaloniaEdit.TextMate": "11.4.1",
+            "CommunityToolkit.Mvvm": "8.4.0",
+            "coverlet.collector": "6.0.4",
+            "FluentAssertions": "8.3.0",
+            "FluentValidation": "11.11.0",
+            "FluentValidation.DependencyInjectionExtensions": "11.11.0",
+            "LiveChartsCore.SkiaSharpView.Avalonia": "2.0.0-rc6.1",
+            "Markdown.Avalonia": "11.0.3-a1",
+            "Material.Icons.Avalonia": "3.0.0-preview6",
+            "MediatR": "11.1.0",
+            "MediatR.Extensions.Microsoft.DependencyInjection": "11.1.0",
+            "Microsoft.AspNetCore.Mvc.Testing": "10.0.4",
+            "Microsoft.AspNetCore.OpenApi": "10.0.4",
+            "Microsoft.Data.Sqlite": "10.0.5",
+            "Microsoft.EntityFrameworkCore": "10.0.5",
+            "Microsoft.EntityFrameworkCore.InMemory": "10.0.5",
+            "Microsoft.EntityFrameworkCore.Sqlite": "10.0.5",
+            "Microsoft.Extensions.Configuration": "10.0.0",
+            "Microsoft.Extensions.Configuration.Abstractions": "10.0.0",
+            "Microsoft.Extensions.Configuration.Binder": "10.0.0",
+            "Microsoft.Extensions.Configuration.EnvironmentVariables": "10.0.0",
+            "Microsoft.Extensions.Configuration.Json": "10.0.0",
+            "Microsoft.Extensions.DependencyInjection": "10.0.5",
+            "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.5",
+            "Microsoft.Extensions.Hosting": "10.0.0",
+            "Microsoft.Extensions.Hosting.Abstractions": "10.0.0",
+            "Microsoft.Extensions.Http": "10.0.0",
+            "Microsoft.Extensions.Logging": "10.0.0",
+            "Microsoft.Extensions.Logging.Abstractions": "10.0.0",
+            "Microsoft.Extensions.Options": "10.0.0",
+            "Microsoft.Extensions.Options.ConfigurationExtensions": "10.0.0",
+            "Microsoft.Extensions.Options.DataAnnotations": "10.0.0",
+            "Microsoft.NET.Test.Sdk": "17.14.1",
+            "NetArchTest.Rules": "1.3.2",
+            "Newtonsoft.Json": "13.0.3",
+            "NSubstitute": "5.3.0",
+            "Serilog": "4.3.1",
+            "Serilog.Extensions.Hosting": "9.0.0",
+            "Serilog.Extensions.Logging": "9.0.0",
+            "Serilog.Formatting.Compact": "3.0.0",
+            "Serilog.Sinks.Console": "6.1.1",
+            "Serilog.Sinks.Debug": "3.0.0",
+            "Serilog.Sinks.File": "7.0.0",
+            "ShowMeTheXaml.Avalonia": "1.5.2",
+            "ShowMeTheXaml.Avalonia.Generator": "1.5.2",
+            "SkiaSharp": "3.119.1",
+            "SkiaSharp.NativeAssets.Linux": "3.119.1",
+            "SukiUI": "6.0.4-nightly20260124",
+            "Swashbuckle.AspNetCore": "10.1.5",
+            "System.Drawing.Common": "8.0.0",
+            "System.Linq.Dynamic.Core": "1.7.1",
+            "System.Text.Json": "10.0.2",
+            "xunit": "2.9.3",
+            "xunit.runner.visualstudio": "3.1.4"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
